@@ -1,6 +1,6 @@
 pkgname=python-schema
-pkgver=0.7.7
-pkgrel=1
+pkgver=0.7.8
+pkgrel=2
 pkgdesc="Schema validation just got Pythonic"
 arch=('x86_64')
 url="https://github.com/keleshev/schema"
@@ -13,7 +13,7 @@ makedepends=(
     'python-wheel'
 )
 source=(https://github.com/keleshev/schema/archive/v${pkgver}/${pkgname#*-}-${pkgver}.tar.gz)
-sha256sums=(5c2fbedb393646aaaaee5dd3098810418a2ed0d7a70294102196a4f6b8e07801)
+sha256sums=(fa2286808bbc9c7015ad0e0253822a3a2e77792f868ab8aefc4afbbc07bc2732)
 
 build() {
     cd ${pkgname#*-}-${pkgver}
